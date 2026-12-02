@@ -4,7 +4,7 @@ let
   isDarwin = pkgs.stdenv.isDarwin;
   nbi = [pkgs.clang pkgs.pkg-config];
   bi = [pkgs.zlib] ++ (if isDarwin then [pkgs.darwin.libpcap] else [pkgs.libpcap pkgs.elfutils]);
-  version = "1.7.0";
+  version = "1.8.0";
   src = fetchFromGitHub {
     owner = "domcyrus";
     repo = "rustnet";
